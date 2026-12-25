@@ -1,0 +1,74 @@
+{
+  "totals": {
+    "applications": 31509,
+    "events": 1202267,
+    "offers": 42995,
+    "times_sent_back": 23055,
+    "paths": 61,
+    "more_than_one_offer": 0.27163667523564694
+  },
+  "duration_by_outcome": [
+    {
+      "outcome": "all applications",
+      "applications": 31509,
+      "mean_days": 21.899605591087255,
+      "median_days": 19.087739212962962
+    },
+    {
+      "outcome": "cancelled",
+      "applications": 10431,
+      "mean_days": 29.88771409960231,
+      "median_days": 31.614779606481484
+    },
+    {
+      "outcome": "denied by the bank",
+      "applications": 3752,
+      "mean_days": 16.803693885054518,
+      "median_days": 14.09035214699074
+    },
+    {
+      "outcome": "loan granted",
+      "applications": 17228,
+      "mean_days": 18.134256890657362,
+      "median_days": 14.8226934375
+    },
+    {
+      "outcome": "still open",
+      "applications": 98,
+      "mean_days": 28.688669669902673,
+      "median_days": 26.998973292824076
+    }
+  ],
+  "open_work_item_duration": [
+    {
+      "activity": "W_Assess potential fraud",
+      "work_items": 355,
+      "avg_open_days": 3.4779332421426705
+    },
+    {
+      "activity": "W_Call after offers",
+      "work_items": 31482,
+      "avg_open_days": 13.990359483200427
+    },
+    {
+      "activity": "W_Call incomplete files",
+      "work_items": 23176,
+      "avg_open_days": 3.992246162506275
+    },
+    {
+      "activity": "W_Complete application",
+      "work_items": 29918,
+      "avg_open_days": 0.9846350460146625
+    },
+    {
+      "activity": "W_Handle leads",
+      "work_items": 3727,
+      "avg_open_days": 0.01614572748660923
+    },
+    {
+      "activity": "W_Validate application",
+      "work_items": 39441,
+      "avg_open_days": 1.6402397445680692
+    }
+  ]
+}

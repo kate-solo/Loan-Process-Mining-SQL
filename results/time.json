@@ -1,0 +1,91 @@
+{
+  "split": {
+    "total_days": 690034.6725695708,
+    "waiting_share": 0.998512717124081,
+    "waiting_on_customer_share": 0.8310497497456215,
+    "waiting_on_bank_share": 0.16895025025437846,
+    "work_minutes_per_application": 46.90210807441231,
+    "days_per_application": 21.899605591087337,
+    "waiting_share_in_a_40_hour_week": 0.9937534119211394
+  },
+  "stages": [
+    {
+      "stage_no": 1,
+      "stage": "Intake and first contact",
+      "waiting_for": "bank",
+      "applications": 31509,
+      "visits": 83441,
+      "total_days": 45639.37744336878,
+      "work_days": 152.93852381943992,
+      "waiting_days": 45486.43891954934,
+      "share_of_total_time": 0.06614070170331524,
+      "days_per_application": 1.4484552808203617,
+      "work_minutes_per_application": 6.989478380779888
+    },
+    {
+      "stage_no": 2,
+      "stage": "Preparing the offer",
+      "waiting_for": "bank",
+      "applications": 31509,
+      "visits": 31509,
+      "total_days": 4767.637465474533,
+      "work_days": 85.07016012731441,
+      "waiting_days": 4682.567305347219,
+      "share_of_total_time": 0.006909272323549581,
+      "days_per_application": 0.1513103388071514,
+      "work_minutes_per_application": 3.8878108027335916
+    },
+    {
+      "stage_no": 3,
+      "stage": "Customer decides on the offer",
+      "waiting_for": "customer",
+      "applications": 31362,
+      "visits": 31362,
+      "total_days": 480357.1892315377,
+      "work_days": 205.41094469907316,
+      "waiting_days": 480151.7782868386,
+      "share_of_total_time": 0.6961348586191617,
+      "days_per_application": 15.245078841966984,
+      "work_minutes_per_application": 9.387532462682577
+    },
+    {
+      "stage_no": 4,
+      "stage": "Checking the documents",
+      "waiting_for": "bank",
+      "applications": 21870,
+      "visits": 38816,
+      "total_days": 65699.83425858809,
+      "work_days": 416.67067437499986,
+      "waiting_days": 65283.16358421309,
+      "share_of_total_time": 0.09521236666837794,
+      "days_per_application": 2.085113277431467,
+      "work_minutes_per_application": 19.04236158240502
+    },
+    {
+      "stage_no": 5,
+      "stage": "Customer sends missing documents",
+      "waiting_for": "customer",
+      "applications": 15003,
+      "visits": 23055,
+      "total_days": 92614.52609645834,
+      "work_days": 166.04946672453661,
+      "waiting_days": 92448.4766297338,
+      "share_of_total_time": 0.1342172064362762,
+      "days_per_application": 2.939303884491997,
+      "work_minutes_per_application": 7.588664574671768
+    },
+    {
+      "stage_no": 6,
+      "stage": "Closing the file",
+      "waiting_for": "bank",
+      "applications": 31411,
+      "visits": 31412,
+      "total_days": 956.1080741434498,
+      "work_days": 0.13698255787037014,
+      "waiting_days": 955.9710915855794,
+      "share_of_total_time": 0.001385594249319483,
+      "days_per_application": 0.03034396756937541,
+      "work_minutes_per_application": 0.006260271139462788
+    }
+  ]
+}

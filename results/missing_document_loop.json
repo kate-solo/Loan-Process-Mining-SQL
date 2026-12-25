@@ -1,0 +1,47 @@
+[
+  {
+    "times_sent_back": 0,
+    "applications": 6867,
+    "avg_days_waiting_for_documents": 0.0,
+    "avg_days_checking": 2.5941267539197073,
+    "granted_share": 0.6671035386631717,
+    "denied_share": 0.32430464540556286,
+    "cancelled_share": 0.008591815931265472
+  },
+  {
+    "times_sent_back": 1,
+    "applications": 9298,
+    "avg_days_waiting_for_documents": 4.103508523347062,
+    "avg_days_checking": 2.805803796612459,
+    "granted_share": 0.8244783824478382,
+    "denied_share": 0.10765756076575608,
+    "cancelled_share": 0.06786405678640568
+  },
+  {
+    "times_sent_back": 2,
+    "applications": 3952,
+    "avg_days_waiting_for_documents": 7.973010253666109,
+    "avg_days_checking": 3.5541288696446576,
+    "granted_share": 0.8782894736842105,
+    "denied_share": 0.06427125506072874,
+    "cancelled_share": 0.05743927125506073
+  },
+  {
+    "times_sent_back": 3,
+    "applications": 1230,
+    "avg_days_waiting_for_documents": 11.266365591049388,
+    "avg_days_checking": 4.260048029791478,
+    "granted_share": 0.8845528455284553,
+    "denied_share": 0.05853658536585366,
+    "cancelled_share": 0.056910569105691054
+  },
+  {
+    "times_sent_back": 4,
+    "applications": 478,
+    "avg_days_waiting_for_documents": 17.044422137910658,
+    "avg_days_checking": 5.153724986198276,
+    "granted_share": 0.8828451882845189,
+    "denied_share": 0.060669456066945605,
+    "cancelled_share": 0.056485355648535567
+  }
+]

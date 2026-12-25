@@ -1,0 +1,17 @@
+name: loan_process_mining
+version: "1.0.0"
+profile: loan_process_mining
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+vars:
+  applications_path: data/applications.parquet
+  events_path: data/events.parquet
+
+models:
+  loan_process_mining:
+    +materialized: table
+    +static_analysis: "off"
+    staging:
+      +materialized: view

@@ -1,0 +1,44 @@
+{
+  "by_speed": [
+    {
+      "speed_fifth": 1,
+      "applications": 6259,
+      "typical_days_to_offer": 0.13757669443700338,
+      "cancelled_share": 0.32519963747029845,
+      "standard_error": 0.005848849418407804
+    },
+    {
+      "speed_fifth": 2,
+      "applications": 6255,
+      "typical_days_to_offer": 0.5928179580860737,
+      "cancelled_share": 0.3181827678016427,
+      "standard_error": 0.005843233183134384
+    },
+    {
+      "speed_fifth": 3,
+      "applications": 6252,
+      "typical_days_to_offer": 0.9521294621813372,
+      "cancelled_share": 0.32533104497901527,
+      "standard_error": 0.005874293079370451
+    },
+    {
+      "speed_fifth": 4,
+      "applications": 6250,
+      "typical_days_to_offer": 1.4557384548653685,
+      "cancelled_share": 0.3308808221985621,
+      "standard_error": 0.00589202347660044
+    },
+    {
+      "speed_fifth": 5,
+      "applications": 6248,
+      "typical_days_to_offer": 2.9319598806300977,
+      "cancelled_share": 0.3511117063875527,
+      "standard_error": 0.005963488178983843
+    }
+  ],
+  "gaps_by_chance": {
+    "low": -0.01402295174346755,
+    "high": 0.018219748849266797,
+    "repeats": 200
+  }
+}

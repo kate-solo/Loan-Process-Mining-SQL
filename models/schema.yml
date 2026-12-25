@@ -1,0 +1,53 @@
+models:
+  - name: stg_applications
+    columns:
+      - name: application_id
+        data_tests: [unique, not_null]
+  - name: stg_events
+    columns:
+      - name: application_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('stg_applications'), field: application_id}
+      - name: event_at
+        data_tests: [not_null]
+  - name: dim_application
+    description: One row per application with product, channel, outcome and key dates.
+    columns:
+      - name: application_id
+        data_tests: [unique, not_null]
+      - name: outcome
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['loan granted', 'denied by the bank', 'cancelled', 'still open']}
+  - name: fct_status_period
+    description: One row per period between two status changes of an application.
+    columns:
+      - name: status
+        data_tests:
+          - relationships:
+              arguments: {to: ref('application_status'), field: status}
+  - name: fct_work_interval
+    description: Time blocks in which somebody was actively working on the application, overlaps merged.
+    columns:
+      - name: work_seconds
+        data_tests: [not_null]
+
+unit_tests:
+  - name: overlapping_work_is_counted_once
+    description: Two work items overlap from 10:05 to 10:10, a third runs later. Expect two blocks of 15 and 5 minutes, and no work time during the pause.
+    model: fct_work_interval
+    given:
+      - input: ref('stg_events')
+        rows:
+          - {application_id: A, event_no: 1, event_type: W, activity: W_Validate application, transition: start, event_at: 2016-01-04 10:00:00}
+          - {application_id: A, event_no: 2, event_type: W, activity: W_Call incomplete files, transition: start, event_at: 2016-01-04 10:05:00}
+          - {application_id: A, event_no: 3, event_type: W, activity: W_Validate application, transition: suspend, event_at: 2016-01-04 10:10:00}
+          - {application_id: A, event_no: 4, event_type: W, activity: W_Call incomplete files, transition: complete, event_at: 2016-01-04 10:15:00}
+          - {application_id: A, event_no: 5, event_type: W, activity: W_Validate application, transition: resume, event_at: 2016-01-05 09:00:00}
+          - {application_id: A, event_no: 6, event_type: W, activity: W_Validate application, transition: complete, event_at: 2016-01-05 09:05:00}
+    expect:
+      rows:
+        - {application_id: A, block_no: 1, work_seconds: 900}
+        - {application_id: A, block_no: 2, work_seconds: 300}

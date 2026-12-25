@@ -1,0 +1,290 @@
+[
+  {
+    "day_no": 0,
+    "still_silent": 31309,
+    "come_back_later": 21870,
+    "chance_to_come_back": 0.6985211919895238,
+    "share_of_replies_received": 0.0,
+    "cancelled_on_this_day": 183
+  },
+  {
+    "day_no": 1,
+    "still_silent": 30626,
+    "come_back_later": 21413,
+    "chance_to_come_back": 0.6991771697250702,
+    "share_of_replies_received": 0.02089620484682213,
+    "cancelled_on_this_day": 78
+  },
+  {
+    "day_no": 2,
+    "still_silent": 30300,
+    "come_back_later": 21178,
+    "chance_to_come_back": 0.6989438943894389,
+    "share_of_replies_received": 0.03164151806127115,
+    "cancelled_on_this_day": 60
+  },
+  {
+    "day_no": 3,
+    "still_silent": 29631,
+    "come_back_later": 20580,
+    "chance_to_come_back": 0.6945428773919207,
+    "share_of_replies_received": 0.05898491083676269,
+    "cancelled_on_this_day": 116
+  },
+  {
+    "day_no": 4,
+    "still_silent": 28533,
+    "come_back_later": 19609,
+    "chance_to_come_back": 0.6872393369081414,
+    "share_of_replies_received": 0.10338363054412437,
+    "cancelled_on_this_day": 192
+  },
+  {
+    "day_no": 5,
+    "still_silent": 27118,
+    "come_back_later": 18391,
+    "chance_to_come_back": 0.678184231875507,
+    "share_of_replies_received": 0.1590763603109282,
+    "cancelled_on_this_day": 128
+  },
+  {
+    "day_no": 6,
+    "still_silent": 24231,
+    "come_back_later": 15640,
+    "chance_to_come_back": 0.6454541702777434,
+    "share_of_replies_received": 0.2848651120256058,
+    "cancelled_on_this_day": 107
+  },
+  {
+    "day_no": 7,
+    "still_silent": 20794,
+    "come_back_later": 12313,
+    "chance_to_come_back": 0.592141964028085,
+    "share_of_replies_received": 0.43699131229995425,
+    "cancelled_on_this_day": 73
+  },
+  {
+    "day_no": 8,
+    "still_silent": 18428,
+    "come_back_later": 10026,
+    "chance_to_come_back": 0.5440633818102887,
+    "share_of_replies_received": 0.5415637860082304,
+    "cancelled_on_this_day": 43
+  },
+  {
+    "day_no": 9,
+    "still_silent": 16774,
+    "come_back_later": 8420,
+    "chance_to_come_back": 0.5019673303922737,
+    "share_of_replies_received": 0.6149977137631458,
+    "cancelled_on_this_day": 42
+  },
+  {
+    "day_no": 10,
+    "still_silent": 15554,
+    "come_back_later": 7243,
+    "chance_to_come_back": 0.46566799537096565,
+    "share_of_replies_received": 0.6688157293095565,
+    "cancelled_on_this_day": 39
+  },
+  {
+    "day_no": 11,
+    "still_silent": 14581,
+    "come_back_later": 6313,
+    "chance_to_come_back": 0.43296070228379396,
+    "share_of_replies_received": 0.7113397347965249,
+    "cancelled_on_this_day": 31
+  },
+  {
+    "day_no": 12,
+    "still_silent": 13737,
+    "come_back_later": 5503,
+    "chance_to_come_back": 0.40059692800465896,
+    "share_of_replies_received": 0.748376771833562,
+    "cancelled_on_this_day": 37
+  },
+  {
+    "day_no": 13,
+    "still_silent": 12905,
+    "come_back_later": 4709,
+    "chance_to_come_back": 0.36489732661759006,
+    "share_of_replies_received": 0.7846822130772748,
+    "cancelled_on_this_day": 31
+  },
+  {
+    "day_no": 14,
+    "still_silent": 12044,
+    "come_back_later": 3880,
+    "chance_to_come_back": 0.322152108933909,
+    "share_of_replies_received": 0.8225880201188843,
+    "cancelled_on_this_day": 33
+  },
+  {
+    "day_no": 15,
+    "still_silent": 11370,
+    "come_back_later": 3240,
+    "chance_to_come_back": 0.2849604221635884,
+    "share_of_replies_received": 0.8518518518518519,
+    "cancelled_on_this_day": 23
+  },
+  {
+    "day_no": 16,
+    "still_silent": 10866,
+    "come_back_later": 2759,
+    "chance_to_come_back": 0.25391128290079146,
+    "share_of_replies_received": 0.8738454503886602,
+    "cancelled_on_this_day": 12
+  },
+  {
+    "day_no": 17,
+    "still_silent": 10558,
+    "come_back_later": 2463,
+    "chance_to_come_back": 0.23328281871566584,
+    "share_of_replies_received": 0.8873799725651578,
+    "cancelled_on_this_day": 17
+  },
+  {
+    "day_no": 18,
+    "still_silent": 10278,
+    "come_back_later": 2200,
+    "chance_to_come_back": 0.21404942595835766,
+    "share_of_replies_received": 0.8994055784179241,
+    "cancelled_on_this_day": 14
+  },
+  {
+    "day_no": 19,
+    "still_silent": 10035,
+    "come_back_later": 1971,
+    "chance_to_come_back": 0.19641255605381167,
+    "share_of_replies_received": 0.9098765432098765,
+    "cancelled_on_this_day": 11
+  },
+  {
+    "day_no": 20,
+    "still_silent": 9813,
+    "come_back_later": 1760,
+    "chance_to_come_back": 0.17935391827168043,
+    "share_of_replies_received": 0.9195244627343393,
+    "cancelled_on_this_day": 9
+  },
+  {
+    "day_no": 21,
+    "still_silent": 9563,
+    "come_back_later": 1519,
+    "chance_to_come_back": 0.15884136777161978,
+    "share_of_replies_received": 0.9305441243712849,
+    "cancelled_on_this_day": 12
+  },
+  {
+    "day_no": 22,
+    "still_silent": 9355,
+    "come_back_later": 1324,
+    "chance_to_come_back": 0.14152859433458043,
+    "share_of_replies_received": 0.9394604481024235,
+    "cancelled_on_this_day": 10
+  },
+  {
+    "day_no": 23,
+    "still_silent": 9168,
+    "come_back_later": 1148,
+    "chance_to_come_back": 0.12521815008726003,
+    "share_of_replies_received": 0.9475080018289895,
+    "cancelled_on_this_day": 9
+  },
+  {
+    "day_no": 24,
+    "still_silent": 9034,
+    "come_back_later": 1024,
+    "chance_to_come_back": 0.11334956829754261,
+    "share_of_replies_received": 0.9531778692272519,
+    "cancelled_on_this_day": 7
+  },
+  {
+    "day_no": 25,
+    "still_silent": 8910,
+    "come_back_later": 909,
+    "chance_to_come_back": 0.10202020202020202,
+    "share_of_replies_received": 0.9584362139917696,
+    "cancelled_on_this_day": 5
+  },
+  {
+    "day_no": 26,
+    "still_silent": 8800,
+    "come_back_later": 808,
+    "chance_to_come_back": 0.09181818181818181,
+    "share_of_replies_received": 0.9630544124371285,
+    "cancelled_on_this_day": 13
+  },
+  {
+    "day_no": 27,
+    "still_silent": 8680,
+    "come_back_later": 701,
+    "chance_to_come_back": 0.08076036866359447,
+    "share_of_replies_received": 0.967946959304984,
+    "cancelled_on_this_day": 10
+  },
+  {
+    "day_no": 28,
+    "still_silent": 8546,
+    "come_back_later": 578,
+    "chance_to_come_back": 0.06763398080973555,
+    "share_of_replies_received": 0.9735711019661637,
+    "cancelled_on_this_day": 11
+  },
+  {
+    "day_no": 29,
+    "still_silent": 8423,
+    "come_back_later": 468,
+    "chance_to_come_back": 0.055562151252522854,
+    "share_of_replies_received": 0.9786008230452675,
+    "cancelled_on_this_day": 7
+  },
+  {
+    "day_no": 30,
+    "still_silent": 8339,
+    "come_back_later": 393,
+    "chance_to_come_back": 0.04712795299196546,
+    "share_of_replies_received": 0.9820301783264747,
+    "cancelled_on_this_day": 7156
+  },
+  {
+    "day_no": 31,
+    "still_silent": 1132,
+    "come_back_later": 343,
+    "chance_to_come_back": 0.3030035335689046,
+    "share_of_replies_received": 0.9843164151806127,
+    "cancelled_on_this_day": 75
+  },
+  {
+    "day_no": 32,
+    "still_silent": 1024,
+    "come_back_later": 310,
+    "chance_to_come_back": 0.302734375,
+    "share_of_replies_received": 0.9858253315043438,
+    "cancelled_on_this_day": 50
+  },
+  {
+    "day_no": 33,
+    "still_silent": 940,
+    "come_back_later": 276,
+    "chance_to_come_back": 0.2936170212765957,
+    "share_of_replies_received": 0.9873799725651577,
+    "cancelled_on_this_day": 31
+  },
+  {
+    "day_no": 34,
+    "still_silent": 877,
+    "come_back_later": 244,
+    "chance_to_come_back": 0.2782212086659065,
+    "share_of_replies_received": 0.9888431641518062,
+    "cancelled_on_this_day": 54
+  },
+  {
+    "day_no": 35,
+    "still_silent": 799,
+    "come_back_later": 220,
+    "chance_to_come_back": 0.2753441802252816,
+    "share_of_replies_received": 0.9899405578417924,
+    "cancelled_on_this_day": 31
+  }
+]

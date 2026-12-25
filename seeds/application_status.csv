@@ -1,0 +1,11 @@
+status,stage_no,stage,waiting_for,is_final
+A_Create Application,1,Intake and first contact,bank,false
+A_Submitted,1,Intake and first contact,bank,false
+A_Concept,1,Intake and first contact,bank,false
+A_Accepted,2,Preparing the offer,bank,false
+A_Complete,3,Customer decides on the offer,customer,false
+A_Validating,4,Checking the documents,bank,false
+A_Incomplete,5,Customer sends missing documents,customer,false
+A_Pending,6,Closing the file,bank,true
+A_Denied,6,Closing the file,bank,true
+A_Cancelled,6,Closing the file,bank,true

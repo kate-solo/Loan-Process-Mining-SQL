@@ -1,0 +1,122 @@
+[
+  {
+    "path_rank": 1,
+    "path": "Accepted > Complete > Cancelled",
+    "applications": 9307,
+    "share": 0.2953759243390777,
+    "running_share": 0.2953759243390777,
+    "median_days": 31.660047361111115
+  },
+  {
+    "path_rank": 2,
+    "path": "Accepted > Complete > Validating > Incomplete > Validating > Pending",
+    "applications": 5090,
+    "share": 0.16154114697388047,
+    "running_share": 0.4569170713129582,
+    "median_days": 13.787011741898148
+  },
+  {
+    "path_rank": 3,
+    "path": "Accepted > Complete > Validating > Pending",
+    "applications": 4581,
+    "share": 0.14538703227649244,
+    "running_share": 0.6023041035894506,
+    "median_days": 11.141988206018517
+  },
+  {
+    "path_rank": 4,
+    "path": "Accepted > Complete > Validating > Incomplete > Pending",
+    "applications": 2574,
+    "share": 0.08169094544415881,
+    "running_share": 0.6839950490336094,
+    "median_days": 16.821775810185187
+  },
+  {
+    "path_rank": 5,
+    "path": "Accepted > Complete > Validating > Denied",
+    "applications": 2227,
+    "share": 0.07067821892157797,
+    "running_share": 0.7546732679551874,
+    "median_days": 13.525795208333333
+  },
+  {
+    "path_rank": 6,
+    "path": "Accepted > Complete > Validating > Incomplete > Validating > Incomplete > Validating > Pending",
+    "applications": 1866,
+    "share": 0.05922117490240884,
+    "running_share": 0.8138944428575963,
+    "median_days": 17.661618564814816
+  },
+  {
+    "path_rank": 7,
+    "path": "Accepted > Complete > Validating > Incomplete > Validating > Incomplete > Pending",
+    "applications": 1600,
+    "share": 0.050779142467231586,
+    "running_share": 0.8646735853248279,
+    "median_days": 21.624878831018517
+  },
+  {
+    "path_rank": 8,
+    "path": "Accepted > Complete > Validating > Incomplete > Validating > Denied",
+    "applications": 871,
+    "share": 0.027642895680599192,
+    "running_share": 0.892316481005427,
+    "median_days": 16.001727037037035
+  },
+  {
+    "path_rank": 9,
+    "path": "Accepted > Complete > Validating > Incomplete > Cancelled",
+    "applications": 610,
+    "share": 0.019359548065632042,
+    "running_share": 0.911676029071059,
+    "median_days": 24.313986041666666
+  },
+  {
+    "path_rank": 10,
+    "path": "Accepted > Complete > Validating > Incomplete > Validating > Incomplete > Validating > Incomplete > Pending",
+    "applications": 557,
+    "share": 0.017677488971404996,
+    "running_share": 0.929353518042464,
+    "median_days": 25.84072611111111
+  },
+  {
+    "path_rank": 11,
+    "path": "Accepted > Complete > Validating > Incomplete > Validating > Incomplete > Validating > Incomplete > Validating > Pending",
+    "applications": 531,
+    "share": 0.016852327906312484,
+    "running_share": 0.9462058459487765,
+    "median_days": 22.083813217592592
+  },
+  {
+    "path_rank": 12,
+    "path": "Accepted > Complete > Validating > Incomplete > Validating > Incomplete > Cancelled",
+    "applications": 220,
+    "share": 0.006982132089244343,
+    "running_share": 0.9531879780380209,
+    "median_days": 28.957547071759258
+  },
+  {
+    "path_rank": 13,
+    "path": "Accepted > Complete > Validating > Incomplete > Validating > Incomplete > Validating > Denied",
+    "applications": 197,
+    "share": 0.0062521819162778885,
+    "running_share": 0.9594401599542988,
+    "median_days": 19.992624421296295
+  },
+  {
+    "path_rank": 14,
+    "path": "Accepted > Complete > Validating > Incomplete > Validating > Incomplete > Validating > Incomplete > Validating > Incomplete > Validating > Pending",
+    "applications": 164,
+    "share": 0.005204862102891237,
+    "running_share": 0.96464502205719,
+    "median_days": 25.153294172453705
+  },
+  {
+    "path_rank": 15,
+    "path": "Accepted > Complete > Validating > Incomplete > Validating > Incomplete > Validating > Incomplete > Validating > Incomplete > Pending",
+    "applications": 141,
+    "share": 0.004474911929924784,
+    "running_share": 0.9691199339871148,
+    "median_days": 28.44201642361111
+  }
+]
