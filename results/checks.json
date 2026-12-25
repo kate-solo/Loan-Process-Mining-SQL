@@ -11,25 +11,25 @@
     {
       "outcome": "all applications",
       "applications": 31509,
-      "mean_days": 21.899605591087255,
+      "mean_days": 21.89960559108727,
       "median_days": 19.087739212962962
     },
     {
       "outcome": "cancelled",
       "applications": 10431,
-      "mean_days": 29.88771409960231,
+      "mean_days": 29.887714099602224,
       "median_days": 31.614779606481484
     },
     {
       "outcome": "denied by the bank",
       "applications": 3752,
-      "mean_days": 16.803693885054518,
+      "mean_days": 16.803693885054532,
       "median_days": 14.09035214699074
     },
     {
       "outcome": "loan granted",
       "applications": 17228,
-      "mean_days": 18.134256890657362,
+      "mean_days": 18.134256890657465,
       "median_days": 14.8226934375
     },
     {
@@ -48,7 +48,7 @@
     {
       "activity": "W_Call after offers",
       "work_items": 31482,
-      "avg_open_days": 13.990359483200427
+      "avg_open_days": 13.99035948320044
     },
     {
       "activity": "W_Call incomplete files",
@@ -58,17 +58,17 @@
     {
       "activity": "W_Complete application",
       "work_items": 29918,
-      "avg_open_days": 0.9846350460146625
+      "avg_open_days": 0.9846350460146622
     },
     {
       "activity": "W_Handle leads",
       "work_items": 3727,
-      "avg_open_days": 0.01614572748660923
+      "avg_open_days": 0.016145727486609224
     },
     {
       "activity": "W_Validate application",
       "work_items": 39441,
-      "avg_open_days": 1.6402397445680692
+      "avg_open_days": 1.6402397445680688
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "split": {
-    "total_days": 690034.6725695708,
+    "total_days": 690034.6725695715,
     "waiting_share": 0.998512717124081,
-    "waiting_on_customer_share": 0.8310497497456215,
-    "waiting_on_bank_share": 0.16895025025437846,
-    "work_minutes_per_application": 46.90210807441231,
-    "days_per_application": 21.899605591087337,
-    "waiting_share_in_a_40_hour_week": 0.9937534119211394
+    "waiting_on_customer_share": 0.8310497497456227,
+    "waiting_on_bank_share": 0.16895025025437713,
+    "work_minutes_per_application": 46.90210807441264,
+    "days_per_application": 21.899605591087354,
+    "waiting_share_in_a_40_hour_week": 0.9937534119211393
   },
   "stages": [
     {
@@ -15,12 +15,12 @@
       "waiting_for": "bank",
       "applications": 31509,
       "visits": 83441,
-      "total_days": 45639.37744336878,
-      "work_days": 152.93852381943992,
-      "waiting_days": 45486.43891954934,
-      "share_of_total_time": 0.06614070170331524,
-      "days_per_application": 1.4484552808203617,
-      "work_minutes_per_application": 6.989478380779888
+      "total_days": 45639.37744336803,
+      "work_days": 152.93852381944504,
+      "waiting_days": 45486.438919548586,
+      "share_of_total_time": 0.06614070170331407,
+      "days_per_application": 1.448455280820338,
+      "work_minutes_per_application": 6.989478380780121
     },
     {
       "stage_no": 2,
@@ -28,12 +28,12 @@
       "waiting_for": "bank",
       "applications": 31509,
       "visits": 31509,
-      "total_days": 4767.637465474533,
-      "work_days": 85.07016012731441,
-      "waiting_days": 4682.567305347219,
-      "share_of_total_time": 0.006909272323549581,
-      "days_per_application": 0.1513103388071514,
-      "work_minutes_per_application": 3.8878108027335916
+      "total_days": 4767.63746547454,
+      "work_days": 85.0701601273146,
+      "waiting_days": 4682.567305347225,
+      "share_of_total_time": 0.006909272323549584,
+      "days_per_application": 0.15131033880715158,
+      "work_minutes_per_application": 3.8878108027336005
     },
     {
       "stage_no": 3,
@@ -41,12 +41,12 @@
       "waiting_for": "customer",
       "applications": 31362,
       "visits": 31362,
-      "total_days": 480357.1892315377,
-      "work_days": 205.41094469907316,
-      "waiting_days": 480151.7782868386,
-      "share_of_total_time": 0.6961348586191617,
-      "days_per_application": 15.245078841966984,
-      "work_minutes_per_application": 9.387532462682577
+      "total_days": 480357.18923153915,
+      "work_days": 205.41094469907418,
+      "waiting_days": 480151.77828684007,
+      "share_of_total_time": 0.696134858619163,
+      "days_per_application": 15.24507884196703,
+      "work_minutes_per_application": 9.387532462682625
     },
     {
       "stage_no": 4,
@@ -54,12 +54,12 @@
       "waiting_for": "bank",
       "applications": 21870,
       "visits": 38816,
-      "total_days": 65699.83425858809,
-      "work_days": 416.67067437499986,
-      "waiting_days": 65283.16358421309,
-      "share_of_total_time": 0.09521236666837794,
-      "days_per_application": 2.085113277431467,
-      "work_minutes_per_application": 19.04236158240502
+      "total_days": 65699.83425858797,
+      "work_days": 416.6706743750001,
+      "waiting_days": 65283.163584212976,
+      "share_of_total_time": 0.09521236666837767,
+      "days_per_application": 2.0851132774314634,
+      "work_minutes_per_application": 19.042361582405032
     },
     {
       "stage_no": 5,
@@ -67,12 +67,12 @@
       "waiting_for": "customer",
       "applications": 15003,
       "visits": 23055,
-      "total_days": 92614.52609645834,
-      "work_days": 166.04946672453661,
-      "waiting_days": 92448.4766297338,
-      "share_of_total_time": 0.1342172064362762,
-      "days_per_application": 2.939303884491997,
-      "work_minutes_per_application": 7.588664574671768
+      "total_days": 92614.52609645836,
+      "work_days": 166.04946672453713,
+      "waiting_days": 92448.47662973382,
+      "share_of_total_time": 0.13421720643627608,
+      "days_per_application": 2.9393038844919976,
+      "work_minutes_per_application": 7.588664574671791
     },
     {
       "stage_no": 6,
@@ -80,12 +80,12 @@
       "waiting_for": "bank",
       "applications": 31411,
       "visits": 31412,
-      "total_days": 956.1080741434498,
-      "work_days": 0.13698255787037014,
-      "waiting_days": 955.9710915855794,
-      "share_of_total_time": 0.001385594249319483,
-      "days_per_application": 0.03034396756937541,
-      "work_minutes_per_application": 0.006260271139462788
+      "total_days": 956.108074143517,
+      "work_days": 0.13698255787037059,
+      "waiting_days": 955.9710915856466,
+      "share_of_total_time": 0.001385594249319579,
+      "days_per_application": 0.030343967569377545,
+      "work_minutes_per_application": 0.006260271139462809
     }
   ]
 }

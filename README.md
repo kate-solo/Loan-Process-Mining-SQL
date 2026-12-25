@@ -2,9 +2,9 @@
 
 **Business question:** where does a loan application wait at a Dutch lender, and does that waiting cost customers?
 
-## Answer: 99.9% of the time, nobody is working on the application
+## Answer: 99.9% of the time, no work is logged on the application
 
-An average application takes 21.9 days and gets 47 minutes of work. 83% of the waiting is for the customer, 17% for the bank (3.7 days). A slow offer goes with only slightly more cancellations: 35.1% for the slowest fifth, 32.5% for the fastest.
+An average application takes 21.9 days and gets 47 minutes of logged work. 83% of the waiting is for the customer, 17% for the bank (3.7 days). A slow offer goes with only slightly more cancellations: 35.1% for the slowest fifth, 32.5% for the fastest.
 
 ![Average days per application in each stage](docs/stages.png)
 

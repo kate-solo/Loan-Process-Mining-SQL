@@ -2,9 +2,9 @@
 
 **Business question:** where does a loan application wait at a Dutch lender, and does that waiting cost customers?
 
-## Answer: {{waiting}} of the time, nobody is working on the application
+## Answer: {{waiting}} of the time, no work is logged on the application
 
-An average application takes {{days}} days and gets {{work_minutes}} minutes of work. {{on_customer}} of the waiting is for the customer, {{on_bank}} for the bank ({{bank_days}} days). A slow offer goes with only slightly more cancellations: {{slow_cancel}} for the slowest fifth, {{fast_cancel}} for the fastest.
+An average application takes {{days}} days and gets {{work_minutes}} minutes of logged work. {{on_customer}} of the waiting is for the customer, {{on_bank}} for the bank ({{bank_days}} days). A slow offer goes with only slightly more cancellations: {{slow_cancel}} for the slowest fifth, {{fast_cancel}} for the fastest.
 
 ![Average days per application in each stage](docs/stages.png)
 

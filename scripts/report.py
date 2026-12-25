@@ -89,10 +89,10 @@ y = range(len(shown))[::-1]
 ax.barh(list(y), [s["days_per_application"] for s in shown], height=0.52, color=[colour[s["waiting_for"]] for s in shown])
 for pos, s in zip(y, shown):
     ax.text(s["days_per_application"] + 0.2, pos, f"{s['days_per_application']:.1f} days", va="center", color=INK, fontweight="bold")
-    ax.text(s["days_per_application"] + 2.75, pos, f"{s['work_minutes_per_application']:.0f} min of work", va="center", color=SOFT)
+    ax.text(s["days_per_application"] + (3.3 if s["days_per_application"] >= 10 else 2.75), pos, f"{s['work_minutes_per_application']:.0f} min of work", va="center", color=SOFT)
 ax.set_yticks(list(y), [s["stage"] for s in shown], color=INK)
 ax.set_xticks([])
-ax.set_xlim(0, 21.5)
+ax.set_xlim(0, 22)
 ax.tick_params(length=0)
 for side in ("top", "right", "bottom"):
     ax.spines[side].set_visible(False)
